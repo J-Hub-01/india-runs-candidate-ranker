@@ -1,0 +1,6 @@
+Role: Senior AI Data Engineer
+Requirements:
+- Must have at least 3 years of hands-on experience with Python.
+- Must have built production-grade AI or LLM applications.
+- Preferred experience with data pipelines and pydantic orchestration frameworks.
+- Key skills: Python, AI, LLM, Pipeline orchestration, Pydantic, Git

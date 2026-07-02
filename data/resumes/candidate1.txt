@@ -1,0 +1,11 @@
+Name: Priya Sharma
+Email: priya.sharma@example.com
+Education: B.Tech in Computer Science
+
+Experience:
+Senior ML Engineer at DataCorp (2021-2024)
+- Built and deployed a production LLM-powered customer support pipeline using Python and Pydantic for schema validation.
+- Owned end-to-end data pipeline orchestration for 3 internal ML products.
+- Used Git for version control across a team of 6 engineers.
+
+Skills: Python, AI, LLM, Pipeline orchestration, Pydantic, Git, Docker

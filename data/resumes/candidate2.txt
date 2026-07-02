@@ -1,0 +1,10 @@
+Name: Rohan Mehta
+Email: rohan.m@example.com
+Education: B.Sc in Physics
+
+Experience:
+Project Coordinator at LogisticsHub (2022-2025)
+- Managed timeline distributions and team synchronization schedules.
+- Monitored product status spreadsheets and client reporting structures.
+
+Skills: Python, AI, LLM, Pipeline orchestration, Pydantic, Git

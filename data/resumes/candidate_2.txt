@@ -1,0 +1,5 @@
+Jane Smith
+jane.smith@email.com
+Skills: Java, Spring Boot, SQL, Docker, AWS
+Experience: 10 years as a backend engineer
+Education: M.Sc in Information Technology

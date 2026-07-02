@@ -1,0 +1,5 @@
+Alex Garcia
+alex.g@email.com
+Skills: Python, Machine Learning, Fast-API, Data Pipelines
+Experience: 2.5 years as a junior engineer
+Education: B.Sc in Physics
